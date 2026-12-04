@@ -1,0 +1,29 @@
+{
+    "header_text": "In the cafeteria",
+    "header_icon": "assets/subtitle.png",
+    "elements": [
+        {
+            "type": "Text",
+            "text": "You are sitting in the cafeteria, when you overhear two people talking saying they think there are too many students of color being admitted to your school. You feel worried that others think you don't belong, and you feel",
+            "html": true
+        },
+        {
+            "type": "WordPuzzle",
+            "correct_feedback": "Correct",
+            "incorrect_feedback": "Whoops! That doesn't look right. Please wait a moment and try again.",
+            "incorrect_delay": 5000,
+            "display_delay": 7000,
+            "words": [
+                "hurt"
+            ],
+            "name": "discrim_ex2_prompt",
+            "missing_letter_count": 1
+        }
+    ],
+    "condition": [
+        "discrim_choice",
+        "=",
+        1
+    ],
+    "navigation_conditions": "wait_for_correct"
+}

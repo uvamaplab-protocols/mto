@@ -1,0 +1,19 @@
+{
+    "elements": [
+        {
+            "type": "Text",
+            "text": "There are lots of differents ways people choose to cope with discrimination. Which would you like to try?\n",
+            "html": true
+        },
+        {
+            "type": "Buttons",
+            "buttons": [
+                "1::Write Your Own Scenarios",
+                "2::Journaling & Community Resources"
+            ],
+            "ColumnCount": 1,
+            "name": "discrim_choice",
+            "variable_name": "discrim_choice"
+        }
+    ]
+}
