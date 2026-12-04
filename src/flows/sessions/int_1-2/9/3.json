@@ -2,13 +2,7 @@
     "elements": [
         {
             "type": "Text",
-            "text": "Bring to mind a social situation that's causing anxiety. Think about what you're worried about.\n\nNow ask yourself: What do I actually know for sure? What am I assuming or predicting?"
-        },
-        {
-            "type": "Entry",
-            "bordered": false,
-            "name": "check_facts",
-            "variable_name": "check_facts"
+            "text": "Choose one muscle group, such as your shoulders, hands, or jaw, and gently tense it for a few seconds. \n\nThen release the tension fully and notice the difference as the muscles soften and relax."
         }
     ],
     "navigation_conditions": [
