@@ -1,0 +1,21 @@
+{
+    "header_text": "Describe Your Concerns About the Situation Initially",
+    "header_icon": "assets/subtitle.png",
+    "elements": [
+        {
+            "type": "Text",
+            "text": "Think about what you might worry about in ways that they might be judging you, or raise the concerns you have about the situation\n\nSome examples you can use:\nI was worried about being judged. \nI thought people might not like me.\nI was concerned for my safety.",
+            "html": true
+        },
+        {
+            "type": "Entry",
+            "bordered": false,
+            "name": "discrim_wyo1_concern"
+        }
+    ],
+    "condition": [
+        "discrim_choice",
+        "=",
+        1
+    ]
+}

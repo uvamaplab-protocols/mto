@@ -12,22 +12,5 @@
         "Physical Health": "physical",
         "Social Situations": "social",
         "Discrimination": "discrimination"
-    },
-    "condition": [
-        "interest",
-        "=",
-        0,
-        "||",
-        "preanxious_forced",
-        "in",
-        [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
-        ]
-    ]
+    }
 }
