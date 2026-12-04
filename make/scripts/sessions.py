@@ -282,7 +282,7 @@ folders['sessions/forced_ema_pre'] = flat(surveys, "forced_ema_pre")
 folders['sessions/int_1-2'] = flat(surveys,"int_1-2")
 folders['sessions/int_2'] = flat(surveys, "int_2")
 folders['sessions/int_1-2/__flow__.json'] = {"mode":"sequential", "take": 1, "condition": ["interest","=",0,"&&","socialcontext","in",[0,1],"&&","preanxious",">","2","||","preanxious_forced","in",[3,4,5,6,7]], "repeat":True }
-folders['sessions/int_2/__flow__.json'] = {"mode":"sequential", "take": 1, "condition": ["interest","=",0,"&&","socialcontext","=",2,"&&","preanxious",">","2","||","preanxious_forced",">","2"], "repeat":True }
+folders['sessions/int_2/__flow__.json'] = {"mode":"sequential", "take": 1, "condition": ["interest","=",0,"&&","socialcontext","=",2,"&&","preanxious",">","2","||","preanxious_forced","in",[3,4,5,6,7]], "repeat":True }
 folders['sessions/ema_mid'] = flat(surveys,"ema_mid")
 
 folders['sessions/domains/discrimination'] = discrimination
