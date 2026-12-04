@@ -1,0 +1,21 @@
+{
+    "header_text": "Journaling",
+    "header_icon": "assets/subtitle.png",
+    "elements": [
+        {
+            "type": "Text",
+            "text": "Take a moment to write out about what has been stressing you out.",
+            "html": true
+        },
+        {
+            "type": "Entry",
+            "bordered": false,
+            "name": "discrim_journal"
+        }
+    ],
+    "condition": [
+        "discrim_choice",
+        "=",
+        2
+    ]
+}
