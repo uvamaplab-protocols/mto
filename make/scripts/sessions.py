@@ -2,6 +2,7 @@ import csv
 import shutil
 
 from collections import defaultdict
+from copy import deepcopy
 from itertools import islice, cycle, chain
 from pathlib import Path
 
@@ -320,6 +321,11 @@ folders['sessions_testing/int_3'] = flat(surveys,"int_3")
 folders['sessions_testing/int_4'] = flat(surveys,"int_4")
 folders['sessions_testing/int_5'] = flat(surveys,"int_5")
 folders['sessions_testing/ema_post'] = flat(surveys,"ema_post")
+
+# The testing menu opens EMA mid on its own, with no earlier answers set, so its pages carry no condition.
+folders['sessions_testing/ema_mid'] = deepcopy(folders['sessions_testing/ema_mid'])
+for pages in folders['sessions_testing/ema_mid'].values():
+    for page in pages: page.pop("condition", None)
 
 #SESSION
     #EMA_PRE (always do this and follow conditions within)
