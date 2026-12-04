@@ -2,12 +2,12 @@
     "elements": [
         {
             "type": "Text",
-            "text": "Breathe in through your nose for a count of four..."
+            "text": "Think of something that is currently distressing for you. Imagine someone else is in the same situation you're facing right now and feeling the same worries you are."
         }
     ],
     "navigation_conditions": [
         {
-            "wait_for_time": 4000
+            "wait_for_time": 5000
         }
     ]
 }

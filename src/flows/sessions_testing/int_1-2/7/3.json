@@ -2,7 +2,13 @@
     "elements": [
         {
             "type": "Text",
-            "text": "Bring to mind a current or upcoming social situation that's causing anxiety. Identify one specific action you would normally avoid in that situation.\n\nIf you are in a social situation, do that action. If you are alone, imagine yourself doing that action and staying in the situation without escaping or doing something to avoid the hard parts."
+            "text": "Pick one activity you might enjoy - keep it low-pressure. It can be something you do alone or with others. Take a moment to schedule it so it's more likely to happen.\n\nThe goal isn't to feel anxiety-free, but to make room for enjoyment even if some anxiety shows up. \n\n What's something you might do, and when might you do it?"
+        },
+        {
+            "type": "Entry",
+            "bordered": false,
+            "name": "schedule_fun",
+            "variable_name": "schedule_fun"
         }
     ],
     "navigation_conditions": [

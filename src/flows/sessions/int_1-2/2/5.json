@@ -2,12 +2,12 @@
     "elements": [
         {
             "type": "Text",
-            "text": "Bring to mind a social situation that's causing anxiety. Think about what you're worried about."
+            "text": "Breathe in through your nose for a count of four... \n\nhold for four... \n\nexhale for four... \n\n and pause again for four."
         }
     ],
     "navigation_conditions": [
         {
-            "wait_for_time": 5000
+            "wait_for_time": 4000
         }
     ]
 }

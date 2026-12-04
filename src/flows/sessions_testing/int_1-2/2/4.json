@@ -2,7 +2,12 @@
     "elements": [
         {
             "type": "Text",
-            "text": "Social anxiety often fills in the blanks with worst-case assumptions. This exercise helps you slow down and separate facts from guesses."
+            "text": "Breathe in through your nose for a count of four... \n\nhold for four... \n\nexhale for four..."
+        }
+    ],
+    "navigation_conditions": [
+        {
+            "wait_for_time": 4000
         }
     ]
 }

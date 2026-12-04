@@ -2,7 +2,13 @@
     "elements": [
         {
             "type": "Text",
-            "text": "Bring to mind a current or upcoming social situation that's causing anxiety. Identify one specific action you would normally avoid in that situation."
+            "text": "When anxiety is high, it's easy to put enjoyable things on hold. Choosing a small, pleasant activity can help lift your mood and build confidence over time. \n\nWhat is a small pleasant activity you might choose, and when might you do it?"
+        },
+        {
+            "type": "Entry",
+            "bordered": false,
+            "name": "schedule_fun",
+            "variable_name": "schedule_fun"
         }
     ],
     "navigation_conditions": [
