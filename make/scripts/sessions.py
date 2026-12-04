@@ -276,7 +276,7 @@ del surveys["int_1"]
 # Define folders
 folders = {}
 
-folders['sessions/__flow__.json'] = {"mode":"sequential", "order": ["ema_pre","int_1","int_2","ema_mid","domains","int_3","int_4","int_5","ema_post"] }
+folders['sessions/__flow__.json'] = {"mode":"sequential", "order": ["ema_pre","int_1-2","int_2","ema_mid","domains","int_3","int_4","int_5","ema_post"] }
 folders['sessions/ema_pre'] = flat(surveys, "ema_pre")
 folders['sessions/forced_ema_pre'] = flat(surveys, "forced_ema_pre")
 folders['sessions/int_1-2'] = flat(surveys,"int_1-2")
