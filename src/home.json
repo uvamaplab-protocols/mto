@@ -10,11 +10,9 @@
                 "icon": "/assets/home_banner.png"
             },
             {
-                "type": "button",
-                "hideoncomplete": true,
+                "type": "survey",
                 "action": {
-                    "text": "Show Surveys",
-                    "action": "navmodal://Survey"
+                    "text": "Surveys"
                 }
             },
             {
